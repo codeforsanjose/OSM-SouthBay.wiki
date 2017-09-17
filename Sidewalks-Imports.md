@@ -1,5 +1,6 @@
 Related Imports:
 https://wiki.openstreetmap.org/wiki/RTPO_OVRDC_Sidewalk_Import
+https://wiki.openstreetmap.org/wiki/Seattle,_Washington/Sidewalk_Import
 
 
 Source Data:
